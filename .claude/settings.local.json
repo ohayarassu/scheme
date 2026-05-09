@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-Content *)",
+      "PowerShell(cd D:\\\\projects\\\\scheme; $env:PYTHONIOENCODING='utf-8'; python main.py)"
+    ]
+  }
+}

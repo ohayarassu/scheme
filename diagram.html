@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Получение задачи  →  Разработка проекта  →  Готовый продукт</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: linear-gradient(135deg, #C3CFE2 0%, #D6E4F0 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 32px 20px;
+      font-family: 'Segoe UI', Arial, sans-serif;
+    }
+    h1 {
+      color: #2D3748;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-bottom: 14px;
+      text-shadow: 0 1px 2px rgba(0,0,0,.12);
+    }
+    .controls {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .controls button {
+      background: #fff;
+      border: 1px solid #CBD5E0;
+      color: #2D3748;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-family: inherit;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+      box-shadow: 0 1px 3px rgba(0,0,0,.08);
+    }
+    .controls button:hover {
+      background: #EBF4FF;
+      border-color: #90CDF4;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 28px 32px;
+      box-shadow: 0 8px 32px rgba(0,0,0,.13);
+      max-width: 100%;
+      overflow: hidden;
+    }
+    .dir-node { cursor: pointer; }
+    svg { display: block; }
+    .hint {
+      margin-top: 10px;
+      color: #A0AEC0;
+      font-size: 11px;
+    }
+    footer {
+      margin-top: 8px;
+      color: #718096;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Получение задачи  →  Разработка проекта  →  Готовый продукт</h1>
+  <div class="controls">
+    <button id="btn-collapse">&#9654; Свернуть всё</button>
+    <button id="btn-expand">&#9660; Развернуть всё</button>
+    <button id="btn-reset">&#8859; Сбросить вид</button>
+  </div>
+  <div class="card">
+    <svg xmlns="http://www.w3.org/2000/svg" width="990" height="512" font-family="'Segoe UI', Arial, sans-serif" style="cursor:grab;user-select:none;-webkit-user-select:none" overflow="visible">
+<defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="1" dy="2" stdDeviation="3.5" flood-color="#00000033"/>
+  </filter>
+  <linearGradient id="gAB" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#4A5568"/>
+    <stop offset="100%" stop-color="#2D3748"/>
+  </linearGradient>
+  <linearGradient id="gCen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#2B6CB0"/>
+    <stop offset="100%" stop-color="#1A4A7A"/>
+  </linearGradient>
+  <marker id="arr" markerWidth="9" markerHeight="7"
+          refX="8" refY="3.5" orient="auto">
+    <polygon points="0 0, 9 3.5, 0 7" fill="#4A5568"/>
+  </marker>
+</defs>
+<rect width="990" height="512" fill="#EDF2F7" rx="8"/>
+<g id="viewport">
+<line x1="160.0" y1="256.0" x2="211.0" y2="256.0" stroke="#4A5568" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="35.0" y="229.0" width="125" height="54" rx="10" fill="url(#gAB)" filter="url(#sh)"/>
+<text x="97.5" y="256.0" text-anchor="middle" font-size="13" font-weight="bold" fill="white" dominant-baseline="central">Получение задачи</text>
+<rect x="212.0" y="222.0" width="155" height="68" rx="12" fill="url(#gCen)" filter="url(#sh)"/>
+<text text-anchor="middle" font-size="14" font-weight="bold" fill="white"><tspan x="289.5" y="245.9" dominant-baseline="central">Разработка</tspan><tspan x="289.5" y="266.1" dominant-baseline="central">проекта</tspan></text>
+<path d="M367.0,256.0 C393.0,256.0 393.0,79.0 419.0,79.0" stroke="#3498DB" stroke-width="2.5" fill="none" opacity="0.9"/>
+<g class="dir-node" data-dir="0">
+<rect x="419.0" y="58.0" width="148" height="42" rx="8" fill="#3498DB" filter="url(#sh)"/>
+<text x="493.0" y="79.0" text-anchor="middle" font-size="12" font-weight="bold" fill="white" dominant-baseline="central">Проектирование</text>
+<text id="ind-0" x="557.0" y="79.0" font-size="9" fill="rgba(255,255,255,0.75)" dominant-baseline="central" text-anchor="middle">&#9660;</text>
+</g>
+<g id="items-0">
+<line x1="567.0" y1="79.0" x2="591.0" y2="48.0" stroke="#3498DB" stroke-width="1.5" opacity="0.5"/>
+<rect x="583.0" y="35.0" width="183" height="24" rx="5" fill="#3498DB" opacity="0.13"/>
+<circle cx="592.0" cy="48.0" r="3.5" fill="#3498DB"/>
+<text x="603.0" y="48.0" font-size="11" fill="#2D3748" dominant-baseline="central">Анализ требований</text>
+<line x1="567.0" y1="79.0" x2="591.0" y2="79.0" stroke="#3498DB" stroke-width="1.5" opacity="0.5"/>
+<rect x="583.0" y="66.0" width="183" height="24" rx="5" fill="#3498DB" opacity="0.13"/>
+<circle cx="592.0" cy="79.0" r="3.5" fill="#3498DB"/>
+<text x="603.0" y="79.0" font-size="11" fill="#2D3748" dominant-baseline="central">Архитектура системы</text>
+<line x1="567.0" y1="79.0" x2="591.0" y2="110.0" stroke="#3498DB" stroke-width="1.5" opacity="0.5"/>
+<rect x="583.0" y="97.0" width="183" height="24" rx="5" fill="#3498DB" opacity="0.13"/>
+<circle cx="592.0" cy="110.0" r="3.5" fill="#3498DB"/>
+<text x="603.0" y="110.0" font-size="11" fill="#2D3748" dominant-baseline="central">Прототипирование</text>
+<path d="M770.0,79.0 C800.0,79.0 800.0,256.0 830.0,256.0" stroke="#3498DB" stroke-width="1.5" fill="none" opacity="0.35" stroke-dasharray="5,3" marker-end="url(#arr)"/>
+</g>
+<path d="M367.0,256.0 C393.0,256.0 393.0,197.0 419.0,197.0" stroke="#E67E22" stroke-width="2.5" fill="none" opacity="0.9"/>
+<g class="dir-node" data-dir="1">
+<rect x="419.0" y="176.0" width="148" height="42" rx="8" fill="#E67E22" filter="url(#sh)"/>
+<text x="493.0" y="197.0" text-anchor="middle" font-size="12" font-weight="bold" fill="white" dominant-baseline="central">Разработка</text>
+<text id="ind-1" x="557.0" y="197.0" font-size="9" fill="rgba(255,255,255,0.75)" dominant-baseline="central" text-anchor="middle">&#9660;</text>
+</g>
+<g id="items-1">
+<line x1="567.0" y1="197.0" x2="591.0" y2="166.0" stroke="#E67E22" stroke-width="1.5" opacity="0.5"/>
+<rect x="583.0" y="153.0" width="183" height="24" rx="5" fill="#E67E22" opacity="0.13"/>
+<circle cx="592.0" cy="166.0" r="3.5" fill="#E67E22"/>
+<text x="603.0" y="166.0" font-size="11" fill="#2D3748" dominant-baseline="central">Frontend</text>
+<line x1="567.0" y1="197.0" x2="591.0" y2="197.0" stroke="#E67E22" stroke-width="1.5" opacity="0.5"/>
+<rect x="583.0" y="184.0" width="183" height="24" rx="5" fill="#E67E22" opacity="0.13"/>
+<circle cx="592.0" cy="197.0" r="3.5" fill="#E67E22"/>
+<text x="603.0" y="197.0" font-size="11" fill="#2D3748" dominant-baseline="central">Backend</text>
+<line x1="567.0" y1="197.0" x2="591.0" y2="228.0" stroke="#E67E22" stroke-width="1.5" opacity="0.5"/>
+<rect x="583.0" y="215.0" width="183" height="24" rx="5" fill="#E67E22" opacity="0.13"/>
+<circle cx="592.0" cy="228.0" r="3.5" fill="#E67E22"/>
+<text x="603.0" y="228.0" font-size="11" fill="#2D3748" dominant-baseline="central">База данных</text>
+<path d="M770.0,197.0 C800.0,197.0 800.0,256.0 830.0,256.0" stroke="#E67E22" stroke-width="1.5" fill="none" opacity="0.35" stroke-dasharray="5,3" marker-end="url(#arr)"/>
+</g>
+<path d="M367.0,256.0 C393.0,256.0 393.0,315.0 419.0,315.0" stroke="#2ECC71" stroke-width="2.5" fill="none" opacity="0.9"/>
+<g class="dir-node" data-dir="2">
+<rect x="419.0" y="294.0" width="148" height="42" rx="8" fill="#2ECC71" filter="url(#sh)"/>
+<text x="493.0" y="315.0" text-anchor="middle" font-size="12" font-weight="bold" fill="white" dominant-baseline="central">Тестирование</text>
+<text id="ind-2" x="557.0" y="315.0" font-size="9" fill="rgba(255,255,255,0.75)" dominant-baseline="central" text-anchor="middle">&#9660;</text>
+</g>
+<g id="items-2">
+<line x1="567.0" y1="315.0" x2="591.0" y2="284.0" stroke="#2ECC71" stroke-width="1.5" opacity="0.5"/>
+<rect x="583.0" y="271.0" width="183" height="24" rx="5" fill="#2ECC71" opacity="0.13"/>
+<circle cx="592.0" cy="284.0" r="3.5" fill="#2ECC71"/>
+<text x="603.0" y="284.0" font-size="11" fill="#2D3748" dominant-baseline="central">Юнит-тесты</text>
+<line x1="567.0" y1="315.0" x2="591.0" y2="315.0" stroke="#2ECC71" stroke-width="1.5" opacity="0.5"/>
+<rect x="583.0" y="302.0" width="183" height="24" rx="5" fill="#2ECC71" opacity="0.13"/>
+<circle cx="592.0" cy="315.0" r="3.5" fill="#2ECC71"/>
+<text x="603.0" y="315.0" font-size="11" fill="#2D3748" dominant-baseline="central">Интеграционные тесты</text>
+<line x1="567.0" y1="315.0" x2="591.0" y2="346.0" stroke="#2ECC71" stroke-width="1.5" opacity="0.5"/>
+<rect x="583.0" y="333.0" width="183" height="24" rx="5" fill="#2ECC71" opacity="0.13"/>
+<circle cx="592.0" cy="346.0" r="3.5" fill="#2ECC71"/>
+<text x="603.0" y="346.0" font-size="11" fill="#2D3748" dominant-baseline="central">Ревью кода</text>
+<path d="M770.0,315.0 C800.0,315.0 800.0,256.0 830.0,256.0" stroke="#2ECC71" stroke-width="1.5" fill="none" opacity="0.35" stroke-dasharray="5,3" marker-end="url(#arr)"/>
+</g>
+<path d="M367.0,256.0 C393.0,256.0 393.0,433.0 419.0,433.0" stroke="#9B59B6" stroke-width="2.5" fill="none" opacity="0.9"/>
+<g class="dir-node" data-dir="3">
+<rect x="419.0" y="412.0" width="148" height="42" rx="8" fill="#9B59B6" filter="url(#sh)"/>
+<text x="493.0" y="433.0" text-anchor="middle" font-size="12" font-weight="bold" fill="white" dominant-baseline="central">Деплой</text>
+<text id="ind-3" x="557.0" y="433.0" font-size="9" fill="rgba(255,255,255,0.75)" dominant-baseline="central" text-anchor="middle">&#9660;</text>
+</g>
+<g id="items-3">
+<line x1="567.0" y1="433.0" x2="591.0" y2="402.0" stroke="#9B59B6" stroke-width="1.5" opacity="0.5"/>
+<rect x="583.0" y="389.0" width="183" height="24" rx="5" fill="#9B59B6" opacity="0.13"/>
+<circle cx="592.0" cy="402.0" r="3.5" fill="#9B59B6"/>
+<text x="603.0" y="402.0" font-size="11" fill="#2D3748" dominant-baseline="central">CI/CD пайплайн</text>
+<line x1="567.0" y1="433.0" x2="591.0" y2="433.0" stroke="#9B59B6" stroke-width="1.5" opacity="0.5"/>
+<rect x="583.0" y="420.0" width="183" height="24" rx="5" fill="#9B59B6" opacity="0.13"/>
+<circle cx="592.0" cy="433.0" r="3.5" fill="#9B59B6"/>
+<text x="603.0" y="433.0" font-size="11" fill="#2D3748" dominant-baseline="central">Настройка сервера</text>
+<line x1="567.0" y1="433.0" x2="591.0" y2="464.0" stroke="#9B59B6" stroke-width="1.5" opacity="0.5"/>
+<rect x="583.0" y="451.0" width="183" height="24" rx="5" fill="#9B59B6" opacity="0.13"/>
+<circle cx="592.0" cy="464.0" r="3.5" fill="#9B59B6"/>
+<text x="603.0" y="464.0" font-size="11" fill="#2D3748" dominant-baseline="central">Мониторинг</text>
+<path d="M770.0,433.0 C800.0,433.0 800.0,256.0 830.0,256.0" stroke="#9B59B6" stroke-width="1.5" fill="none" opacity="0.35" stroke-dasharray="5,3" marker-end="url(#arr)"/>
+</g>
+<rect x="830.0" y="229.0" width="125" height="54" rx="10" fill="url(#gAB)" filter="url(#sh)"/>
+<text x="892.5" y="256.0" text-anchor="middle" font-size="13" font-weight="bold" fill="white" dominant-baseline="central">Готовый продукт</text>
+</g>
+</svg>
+  </div>
+  <p class="hint">Колесо мыши — масштаб &nbsp;·&nbsp; Перетаскивание — перемещение &nbsp;·&nbsp; Клик на ветку — свернуть/развернуть</p>
+  <footer>Сгенерировано: 09.05.2026 00:05 &nbsp;·&nbsp; process.txt → diagram.html</footer>
+  <script>
+(function () {
+  var svg = document.querySelector('svg');
+  var vp  = document.getElementById('viewport');
+  if (!svg || !vp) return;
+
+  var scale = 1, tx = 0, ty = 0;
+  var dragging = false, startX = 0, startY = 0;
+
+  function applyTransform() {
+    vp.setAttribute('transform',
+      'translate(' + tx.toFixed(1) + ',' + ty.toFixed(1) + ') scale(' + scale.toFixed(4) + ')');
+  }
+
+  /* Zoom toward cursor position */
+  svg.addEventListener('wheel', function (e) {
+    e.preventDefault();
+    var factor = e.deltaY < 0 ? 1.12 : 1 / 1.12;
+    var rect   = svg.getBoundingClientRect();
+    var mx = e.clientX - rect.left;
+    var my = e.clientY - rect.top;
+    tx = mx - (mx - tx) * factor;
+    ty = my - (my - ty) * factor;
+    scale = Math.max(0.1, Math.min(10, scale * factor));
+    applyTransform();
+  }, { passive: false });
+
+  /* Pan on drag (skip if clicking a direction node) */
+  svg.addEventListener('mousedown', function (e) {
+    if (e.target.closest && e.target.closest('.dir-node')) return;
+    dragging = true;
+    startX = e.clientX - tx;
+    startY = e.clientY - ty;
+    svg.style.cursor = 'grabbing';
+    e.preventDefault();
+  });
+  window.addEventListener('mousemove', function (e) {
+    if (!dragging) return;
+    tx = e.clientX - startX;
+    ty = e.clientY - startY;
+    applyTransform();
+  });
+  window.addEventListener('mouseup', function () {
+    dragging = false;
+    svg.style.cursor = 'grab';
+  });
+
+  /* Collapse / expand direction items on click */
+  document.querySelectorAll('.dir-node').forEach(function (g) {
+    g.addEventListener('click', function () {
+      var i   = g.dataset.dir;
+      var grp = document.getElementById('items-' + i);
+      if (!grp) return;
+      var isHidden = grp.getAttribute('visibility') === 'hidden';
+      grp.setAttribute('visibility', isHidden ? 'visible' : 'hidden');
+      var ind = document.getElementById('ind-' + i);
+      if (ind) ind.textContent = isHidden ? '▼' : '▶';
+    });
+  });
+
+  /* Control buttons */
+  var btnCollapse = document.getElementById('btn-collapse');
+  var btnExpand   = document.getElementById('btn-expand');
+  var btnReset    = document.getElementById('btn-reset');
+
+  if (btnCollapse) btnCollapse.addEventListener('click', function () {
+    document.querySelectorAll('[id^="items-"]').forEach(function (g) {
+      g.setAttribute('visibility', 'hidden');
+    });
+    document.querySelectorAll('[id^="ind-"]').forEach(function (t) {
+      t.textContent = '▶';
+    });
+  });
+  if (btnExpand) btnExpand.addEventListener('click', function () {
+    document.querySelectorAll('[id^="items-"]').forEach(function (g) {
+      g.setAttribute('visibility', 'visible');
+    });
+    document.querySelectorAll('[id^="ind-"]').forEach(function (t) {
+      t.textContent = '▼';
+    });
+  });
+  if (btnReset) btnReset.addEventListener('click', function () {
+    scale = 1; tx = 0; ty = 0;
+    applyTransform();
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "title": "Process diagram",
+    "version": 1
+  },
+  "nodes": [
+    {
+      "id": "A",
+      "title": "Получение задачи",
+      "type": "start"
+    },
+    {
+      "id": "center",
+      "title": "Разработка проекта",
+      "type": "decomposition"
+    },
+    {
+      "id": "B",
+      "title": "Готовый продукт",
+      "type": "end"
+    }
+  ],
+  "branches": [
+    {
+      "id": "branch_1",
+      "title": "Проектирование",
+      "type": "branch",
+      "items": [
+        {
+          "id": "branch_1_item_1",
+          "title": "Анализ требований",
+          "type": "step",
+          "input": null,
+          "transform": null,
+          "output": null,
+          "subprocess": null
+        },
+        {
+          "id": "branch_1_item_2",
+          "title": "Архитектура системы",
+          "type": "step",
+          "input": null,
+          "transform": null,
+          "output": null,
+          "subprocess": null
+        },
+        {
+          "id": "branch_1_item_3",
+          "title": "Прототипирование",
+          "type": "step",
+          "input": null,
+          "transform": null,
+          "output": null,
+          "subprocess": null
+        }
+      ]
+    },
+    {
+      "id": "branch_2",
+      "title": "Разработка",
+      "type": "branch",
+      "items": [
+        {
+          "id": "branch_2_item_1",
+          "title": "Frontend",
+          "type": "step",
+          "input": null,
+          "transform": null,
+          "output": null,
+          "subprocess": null
+        },
+        {
+          "id": "branch_2_item_2",
+          "title": "Backend",
+          "type": "step",
+          "input": null,
+          "transform": null,
+          "output": null,
+          "subprocess": null
+        },
+        {
+          "id": "branch_2_item_3",
+          "title": "База данных",
+          "type": "step",
+          "input": null,
+          "transform": null,
+          "output": null,
+          "subprocess": null
+        }
+      ]
+    },
+    {
+      "id": "branch_3",
+      "title": "Тестирование",
+      "type": "branch",
+      "items": [
+        {
+          "id": "branch_3_item_1",
+          "title": "Юнит-тесты",
+          "type": "step",
+          "input": null,
+          "transform": null,
+          "output": null,
+          "subprocess": null
+        },
+        {
+          "id": "branch_3_item_2",
+          "title": "Интеграционные тесты",
+          "type": "step",
+          "input": null,
+          "transform": null,
+          "output": null,
+          "subprocess": null
+        },
+        {
+          "id": "branch_3_item_3",
+          "title": "Ревью кода",
+          "type": "step",
+          "input": null,
+          "transform": null,
+          "output": null,
+          "subprocess": null
+        }
+      ]
+    },
+    {
+      "id": "branch_4",
+      "title": "Деплой",
+      "type": "branch",
+      "items": [
+        {
+          "id": "branch_4_item_1",
+          "title": "CI/CD пайплайн",
+          "type": "step",
+          "input": null,
+          "transform": null,
+          "output": null,
+          "subprocess": null
+        },
+        {
+          "id": "branch_4_item_2",
+          "title": "Настройка сервера",
+          "type": "step",
+          "input": null,
+          "transform": null,
+          "output": null,
+          "subprocess": null
+        },
+        {
+          "id": "branch_4_item_3",
+          "title": "Мониторинг",
+          "type": "step",
+          "input": null,
+          "transform": null,
+          "output": null,
+          "subprocess": null
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "A",
+      "to": "center"
+    },
+    {
+      "from": "center",
+      "to": "branch_1"
+    },
+    {
+      "from": "branch_1",
+      "to": "branch_1_item_1"
+    },
+    {
+      "from": "branch_1_item_1",
+      "to": "B"
+    },
+    {
+      "from": "branch_1",
+      "to": "branch_1_item_2"
+    },
+    {
+      "from": "branch_1_item_2",
+      "to": "B"
+    },
+    {
+      "from": "branch_1",
+      "to": "branch_1_item_3"
+    },
+    {
+      "from": "branch_1_item_3",
+      "to": "B"
+    },
+    {
+      "from": "center",
+      "to": "branch_2"
+    },
+    {
+      "from": "branch_2",
+      "to": "branch_2_item_1"
+    },
+    {
+      "from": "branch_2_item_1",
+      "to": "B"
+    },
+    {
+      "from": "branch_2",
+      "to": "branch_2_item_2"
+    },
+    {
+      "from": "branch_2_item_2",
+      "to": "B"
+    },
+    {
+      "from": "branch_2",
+      "to": "branch_2_item_3"
+    },
+    {
+      "from": "branch_2_item_3",
+      "to": "B"
+    },
+    {
+      "from": "center",
+      "to": "branch_3"
+    },
+    {
+      "from": "branch_3",
+      "to": "branch_3_item_1"
+    },
+    {
+      "from": "branch_3_item_1",
+      "to": "B"
+    },
+    {
+      "from": "branch_3",
+      "to": "branch_3_item_2"
+    },
+    {
+      "from": "branch_3_item_2",
+      "to": "B"
+    },
+    {
+      "from": "branch_3",
+      "to": "branch_3_item_3"
+    },
+    {
+      "from": "branch_3_item_3",
+      "to": "B"
+    },
+    {
+      "from": "center",
+      "to": "branch_4"
+    },
+    {
+      "from": "branch_4",
+      "to": "branch_4_item_1"
+    },
+    {
+      "from": "branch_4_item_1",
+      "to": "B"
+    },
+    {
+      "from": "branch_4",
+      "to": "branch_4_item_2"
+    },
+    {
+      "from": "branch_4_item_2",
+      "to": "B"
+    },
+    {
+      "from": "branch_4",
+      "to": "branch_4_item_3"
+    },
+    {
+      "from": "branch_4_item_3",
+      "to": "B"
+    }
+  ]
+}
